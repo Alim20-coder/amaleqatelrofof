@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="nav_about">من نحن - عمالقة الرفوف</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../Styles/Style.css">
+    
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+        .hover-shadow:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top custom-navbar">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="../Styles/Photos/logo.jpeg" alt="Logo" width="100" height="70">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar">
+            <div class="offcanvas-header border-bottom border-warning">
+                <h5 class="offcanvas-title text-warning" data-key="nav_title">قائمة عمالقة الرفوف</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+            </div>
+            
+            <div class="offcanvas-body">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html" data-key="nav_home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../assets/mnnhn.html" data-key="nav_about">من نحن</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../assets/khadmtna.html" data-key="nav_services">خدماتنا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../assets/mshrina.html" data-key="nav_projects">مشاريعنا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../assets/etsl.html" data-key="nav_contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<header class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold mb-3" data-key="hero_title">عمالقة الرفوف</h1>
+        <p class="lead fs-4" data-key="hero_desc">الرواد في تجهيز المستودعات والمراكز التجارية بأعلى معايير الجودة</p>
+    </div>
+</header>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h2 class="fw-bold mb-4 border-bottom border-primary border-3 d-inline-block pb-2" data-key="about_title">من نحن؟</h2>
+                <p class="fs-5 text-secondary" data-key="about_desc">نحن في "عمالقة الرفوف" نفخر بكوننا الشريك الاستراتيجي الأول للشركات والمصانع في مصر والشرق الأوسط. متخصصون في تقديم حلول التخزين المتكاملة وتجهيز السوبر ماركت بأحدث الأنظمة التي تضمن استغلال المساحات بأفضل شكل ممكن.</p>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1935&auto=format&fit=crop" class="img-fluid rounded-4 shadow" alt="تجهيزات">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold" data-key="spec_main_title">تخصصاتنا ونشاطاتنا</h2>
+            <p class="text-muted" data-key="spec_main_desc">نقدم مجموعة واسعة من المنتجات المصممة لتناسب كافة الاحتياجات</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm hover-shadow">
+                    <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=2072&auto=format&fit=crop" class="card-img-top" alt="Warehouse">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" data-key="card1_title">رفوف مستودعات (خفيفة وثقيلة)</h5>
+                        <p class="card-text text-secondary small" data-key="card1_desc">أنظمة تخزين تتحمل الأوزان العالية ومصممة بدقة لتناسب المصانع والمخازن الكبرى.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm hover-shadow">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1974&auto=format&fit=crop" class="card-img-top" alt="Supermarket">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" data-key="card2_title">رفوف سوبر ماركت</h5>
+                        <p class="card-text text-secondary small" data-key="card2_desc">تصاميم عصرية جذابة تساعد على عرض المنتجات بشكل مريح وسهل الوصول إليه للعملاء.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm hover-shadow">
+                    <img src="../Styles/Photos/1.jpeg" class="card-img-top" alt="Chrome">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" data-key="card3_title">رفوف كروم</h5>
+                        <p class="card-text text-secondary small" data-key="card3_desc">تتميز بمقاومة الصدأ والمظهر اللامع، مثالية للمطاعم والمستشفيات والمنازل.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-black text-white pt-5 pb-3">
+    <div class="container py-4">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <h5 class="fw-bold mb-4 border-bottom border-warning pb-2 d-inline-block" data-key="footer_map">موقعنا على الخريطة</h5>
+                <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3627.4491937995917!2d46.8560564!3d24.608198400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2fa7bb477bd0d7%3A0x1014939dd4cb0930!2z2LTYsdmD2Kkg2LnZhdin2YTZgtipINin2YTYsdmB2YjZgQ!5e0!3m2!1sar!2seg!4v1773855838895!5m2!1sar!2seg" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                </div>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-4 px-lg-5">
+                <h5 class="fw-bold mb-4 border-bottom border-warning pb-2 d-inline-block" data-key="footer_links">روابط سريعة</h5>
+                <ul class="list-unstyled lh-lg">
+                    <li><a href="../index.html" class="text-secondary text-decoration-none" data-key="nav_home">الرئيسية</a></li>
+                    <li><a href="../assets/mnnhn.html" class="text-secondary text-decoration-none" data-key="nav_about">من نحن</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4">
+                <h5 class="fw-bold mb-4 border-bottom border-warning pb-2 d-inline-block" data-key="footer_contact">تواصل معنا</h5>
+                <a href="tel:0556068510" class="btn btn-outline-light w-100 text-start rounded-0 mb-2">
+                    <i class="fas fa-phone-alt me-2"></i> 0556068510
+                </a>
+            </div>
+
+            <div class="col-lg-3 col-md-4 text-lg-end text-center">
+                <h2 class="fw-bold mb-3" style="color: #BFA35C;">عمالقة الرفوف</h2>
+                <p class="text-secondary small" data-key="footer_company_desc">الرائدون في تجهيز المستودعات بأعلى معايير الجودة.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div id="lang-switcher" class="floating-lang-btn shadow-lg" style="cursor: pointer; position: fixed; bottom: 30px; left: 30px; z-index: 9999; background: #BFA35C; padding: 12px 25px; border-radius: 50px; color: white; display: flex; align-items: center; gap: 10px;">
+    <i class="fa-solid fa-globe"></i>
+    <span id="lang-text" style="font-weight: bold;">English</span>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./mnnhn.js"></script>
+</body>
+</html>
