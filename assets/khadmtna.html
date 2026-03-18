@@ -24,7 +24,7 @@
         .icon-box {
             width: 60px;
             height: 60px;
-            background: #0d6efd;
+            background: #BFA35C;
             color: white;
             border-radius: 12px;
             display: flex;
@@ -39,7 +39,7 @@
             z-index: 1000;
             background: #BFA35C;
             color: white;
-            padding: 12px 20px;
+            padding: 12px 24px;
             border-radius: 50px;
             text-decoration: none;
             display: flex;
@@ -52,13 +52,14 @@
         .designer-link { color: #BFA35C; transition: 0.3s; }
         .designer-link:hover { color: #0d6efd; }
         .leading-loose { line-height: 1.8; }
+        .hero-services { background: #212529; color: white; padding: 60px 0; }
     </style>
 </head>
 <body>
 
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top custom-navbar">
     <div class="container-fluid">
-        <a class="navbar-brand" href="#">
+        <a class="navbar-brand" href="../index.html">
             <img src="../Styles/Photos/logo.jpeg" alt="Logo" width="100" height="70">
         </a>
 
@@ -86,14 +87,14 @@
     </div>
 </nav>
 
-<div class="bg-dark text-white py-5 mb-5 shadow-sm">
+<header class="hero-services text-center shadow-sm">
     <div class="container text-center">
         <h1 class="display-4 fw-bold" data-key="header_h1">خدماتنا المتكاملة</h1>
         <p class="lead" data-key="header_p">نحن نبني القواعد التي يرتكز عليها نجاح مشروعك</p>
     </div>
-</div>
+</header>
 
-<div class="container pb-5">
+<main class="container py-5">
     <div class="row g-4">
         
         <div class="col-12">
@@ -127,17 +128,20 @@
         </div>
 
         <div class="col-md-6">
-            <div class="card service-card shadow-sm h-100 p-4 border-top border-primary border-4">
+            <div class="card service-card shadow-sm h-100 p-4 border-top border-warning border-4">
                 <h4 class="fw-bold" data-key="s3_title">رفوف الكروم الشبكية</h4>
                 <p class="text-secondary" data-key="s3_desc">
                     إذا كنت تبحث عن الأناقة والنظافة في آن واحد، فإن رفوف الكروم هي خيارك الأمثل. هذه الرفوف مصممة خصيصاً للأماكن التي تتطلب معايير صحية عالية مثل المطاعم، المستشفيات، والمطابخ المركزية. بفضل تصميمها الشبكي، تسمح بمرور الهواء ومنع تراكم الأتربة أو الرطوبة، مما يحافظ على سلامة المواد المخزنة. وهي مقاومة تماماً للصدأ والتآكل.
                 </p>
-                <img src="../Styles/Photos/000000000000.jpeg" class="img-fluid rounded mt-3" alt="Chrome Shelves">
+                <img src="../Styles/Photos/000000000000.jpeg" class="img-fluid rounded mt-3" style="max-height: 200px; object-fit: cover;" alt="Chrome Shelves">
             </div>
         </div>
 
         <div class="col-md-6">
             <div class="card service-card shadow-sm h-100 p-4">
+                <div class="icon-box">
+                    <i class="bi bi-person-workspace fs-3"></i>
+                </div>
                 <h4 class="fw-bold" data-key="s4_title">منصات ومكاتب الكاشير</h4>
                 <p class="text-secondary" data-key="s4_desc">
                     منطقة الدفع هي آخر انطباع يتركه المحل لدى العميل، لذا نهتم بتوفير كاشيرات احترافية تجمع بين التصميم المريح والجمال الخارجي. كاشيرات "عمالقة الرفوف" مزودة بأماكن مخصصة لأجهزة الكمبيوتر، الطابعات، وماكينات الفيزا، مع مساحات واسعة لتغليف المنتجات. نوفر موديلات بأحجام مختلفة تناسب الهايبر ماركت والمحلات الصغيرة.
@@ -158,7 +162,7 @@
         </div>
 
         <div class="col-12">
-            <div class="p-4 bg-white rounded shadow-sm border-start border-primary border-4 mt-4">
+            <div class="p-4 bg-white rounded shadow-sm border-start border-warning border-4 mt-4">
                 <h3 class="fw-bold mb-3" data-key="why_title">لماذا تختار "عمالقة الرفوف"؟</h3>
                 <p class="text-secondary leading-loose" data-key="why_desc">
                     في سوق مليء بالخيارات، نبرز نحن كشركاء نجاح وليسوا مجرد موردين. إن خبرتنا الطويلة في مجال التجهيزات المعدنية جعلتنا ندرك أن العميل لا يبحث فقط عن "رف"، بل يبحث عن حل لمشكلة المساحة، وعن أمان لفريق عمله، وعن واجهة مشرفة أمام زبائنه. نحن نلتزم باستخدام خامات مطابقة للمواصفات القياسية، ونوفر خدمات ما بعد البيع من صيانة وفك وتركيب. فريقنا الهندسي جاهز لزيارة موقعك لتقديم استشارة مجانية.
@@ -167,7 +171,7 @@
         </div>
 
     </div>
-</div>
+</main>
 
 <footer class="bg-black text-white pt-5 pb-3">
     <div class="container py-4">
@@ -175,7 +179,7 @@
             <div class="col-lg-4">
                 <h5 class="fw-bold mb-4 border-bottom border-warning pb-2 d-inline-block" data-key="footer_map_title">موقعنا على الخريطة</h5>
                 <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3627.4491937995917!2d46.8560564!3d24.608198400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2fa7bb477bd0d7%3A0x1014939dd4cb0930!2z2LTYsdmD2Kkg2LnZhdin2YTZgtipINin2YTYsdmB2YjZgQ!5e0!3m2!1sar!2seg!4v1773855838895!5m2!1sar!2seg" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                </div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3627.4491937995917!2d46.8560564!3d24.608198400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2fa7bb477bd0d7%3A0x1014939dd4cb0930!2z2LTYsdmD2Kkg2LnZhdin2YTZgtipINin2YTYsdmB2YjZgQ!5e0!3m2!1sar!2seg!4v1773855838895!5m2!1sar!2seg" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                 </div>
             </div>
 
@@ -206,11 +210,6 @@
             <div class="col-lg-3 col-md-4 text-lg-end text-center">
                 <h2 class="fw-bold mb-3" style="color: #BFA35C;" data-key="brand_name">عمالقة الرفوف</h2>
                 <p class="text-secondary small" data-key="footer_about_p">الرائدون في تجهيز المستودعات والمحلات التجارية بأعلى معايير الجودة والمتانة في المملكة العربية السعودية.</p>
-                <div class="mt-4">
-                    <a href="#" class="text-white me-3 fs-5"><i class="fab fa-facebook"></i></a>
-                    <a href="#" class="text-white me-3 fs-5"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="text-white fs-5"><i class="fab fa-twitter"></i></a>
-                </div>
             </div>
         </div>
 
@@ -219,7 +218,7 @@
             <div class="col-12 text-center text-secondary">
                 <p class="mb-0 small">
                     <span data-key="footer_designed_by">تم التصميم بواسطة</span> 
-                    <a href="https://www.facebook.com/profile.php?id=100090592885243" target="_blank" class="designer-link fw-bold text-decoration-none mx-1">GMT</a>
+                    <a href="https://www.facebook.com/profile.php?id=100090592885243" target="_blank" class="designer-link fw-bold text-decoration-none mx-1 text-warning">GMT</a>
                 </p>
                 <p class="mt-2 x-small opacity-50" data-key="footer_rights">جميع الحقوق محفوظة لشركة عمالقة الرفوف © 2026</p>
             </div>
