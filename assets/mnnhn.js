@@ -40,7 +40,11 @@ const translations = {
         footer_links: "روابط سريعة",
         footer_contact: "تواصل معنا",
         footer_company_desc: "الرائدون في تجهيز المستودعات والمحلات التجارية بأعلى معايير الجودة والمتانة في المملكة العربية السعودية.",
-        lang_btn: "English"
+        lang_btn: "English",
+        brand_name:"عمالقة الرفوف ",
+         footer_designed: "تم التصميم بواسطة",
+        footer_copy: "جميع الحقوق محفوظة لشركة عمالقة الرفوف © 2026",
+        
     },
     en: {
         // Navbar
@@ -80,6 +84,9 @@ const translations = {
         footer_links: "Quick Links",
         footer_contact: "Contact Us",
         footer_company_desc: "Leaders in equipping warehouses and commercial shops with the highest standards in Saudi Arabia.",
+        brand_name:"Shelf Giants",
+                footer_designed: "Designed by",
+        footer_copy: "All Rights Reserved to Shelving Giants © 2026",   
         lang_btn: "العربية"
     }
 };
@@ -94,27 +101,29 @@ document.addEventListener("DOMContentLoaded", () => {
     // سحب اللغة المخزنة أو البدء بالعربية
     let currentLang = localStorage.getItem('selectedLang') || 'ar';
 
-    const updateUI = (lang) => {
-        const isAr = lang === 'ar';
-        
-        // تغيير اتجاه الصفحة
-        document.documentElement.lang = lang;
-        document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+const updateUI = (lang) => {
+    const isAr = lang === 'ar';
+    
+    // تغيير اتجاه الصفحة
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
 
-        // البحث عن كل data-key وترجمتها
-        document.querySelectorAll('[data-key]').forEach(el => {
-            const key = el.getAttribute('data-key');
-            if (translations[lang][key]) {
-                el.innerText = translations[lang][key];
-            }
-        });
+    // البحث عن كل data-key وترجمتها
+    document.querySelectorAll('[data-key]').forEach(el => {
+        const key = el.getAttribute('data-key');
+        if (translations[lang] && translations[lang][key]) {
+            el.innerText = translations[lang][key];
+        }
+    });
 
-        // تحديث نص الزرار
+    // تحديث نص الزرار (تم تصحيح المفتاح هنا)
+    if (langText) {
         langText.innerText = translations[lang].lang_btn;
-        
-        // حفظ الاختيار
-        localStorage.setItem('selectedLang', lang);
-    };
+    }
+    
+    // حفظ الاختيار
+    localStorage.setItem('selectedLang', lang);
+};
 
     // تشغيل اللغة عند التحميل
     updateUI(currentLang);

@@ -67,9 +67,8 @@ const translations = {
     }
 };
 
-/**
- * 2. اللوجيك اللي بيترجم أول ما تدوس
- */
+
+
 document.addEventListener("DOMContentLoaded", () => {
     const langBtn = document.getElementById('lang-switcher');
     const langText = document.getElementById('lang-text');
@@ -77,19 +76,17 @@ document.addEventListener("DOMContentLoaded", () => {
     // سحب اللغة الحالية أو البدء بالعربية
     let currentLang = localStorage.getItem('selectedLang') || 'ar';
 
-    // دالة التبديل
     const switchLanguage = (lang) => {
         const isAr = lang === 'ar';
         
-        // تغيير اتجاه الموقع (RTL/LTR)
+        // 1. تغيير اتجاه الموقع
         document.documentElement.lang = lang;
         document.documentElement.dir = isAr ? 'rtl' : 'ltr';
 
-        // ترجمة كل العناصر اللي عندها data-key
+        // 2. ترجمة كل العناصر اللي عندها data-key
         document.querySelectorAll('[data-key]').forEach(element => {
             const key = element.getAttribute('data-key');
-            if (translations[lang][key]) {
-                // لو هو عنوان الصفحة (Title)
+            if (translations[lang] && translations[lang][key]) {
                 if (element.tagName === 'TITLE') {
                     document.title = translations[lang][key];
                 } else {
@@ -98,36 +95,49 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
 
-        // تغيير نص الزرار وحركته بالـ GSAP
-        langText.innerText = translations[lang].lang_btn;
-        
-        gsap.to(langBtn, {
-            left: isAr ? "30px" : "auto",
-            right: isAr ? "auto" : "30px",
-            duration: 0.5,
-            ease: "back.out(1.7)"
-        });
+        // 3. تحديث نص الزرار
+        if (langText) {
+            langText.innerText = translations[lang].lang_btn;
+        }
 
-        // حفظ الاختيار عشان لما اليوزر يقلب بين الصفحات
+        // 4. حركة الزرار (تعديل عشان يشتغل صح)
+        // بنستخدم clearProps عشان GSAP ميعملش تعارض بين اليمين والشمال
+        if (typeof gsap !== "undefined") {
+            if (isAr) {
+                gsap.set(langBtn, { right: "auto", left: "30px" });
+            } else {
+                gsap.set(langBtn, { left: "auto", right: "30px" });
+            }
+            gsap.from(langBtn, { scale: 0.8, duration: 0.3, ease: "back.out" });
+        }
+
+        // 5. حفظ الاختيار
         localStorage.setItem('selectedLang', lang);
     };
 
-    // تشغيل اللغة عند التحميل
+    // تشغيل اللغة عند التحميل لأول مرة
     switchLanguage(currentLang);
 
-    // أهم جزء: عند الضغط على الزرار
-    langBtn.addEventListener('click', () => {
-        currentLang = (currentLang === 'ar') ? 'en' : 'ar';
-        switchLanguage(currentLang);
-    });
+    // حدث الضغط على الزرار
+    if (langBtn) {
+        langBtn.addEventListener('click', () => {
+            currentLang = (currentLang === 'ar') ? 'en' : 'ar';
+            switchLanguage(currentLang);
+        });
+    }
 
-    // حركات GSAP الإضافية
-    gsap.registerPlugin(ScrollTrigger);
-    gsap.from(".project-card", {
-        scrollTrigger: ".project-card",
-        y: 50,
-        opacity: 0,
-        duration: 0.8,
-        stagger: 0.2
-    });
+    // حركات GSAP للسكاشن (تأكد من استدعاء ScrollTrigger)
+    if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.from(".project-card", {
+            scrollTrigger: {
+                trigger: ".project-card",
+                start: "top 85%",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.2
+        });
+    }
 });
